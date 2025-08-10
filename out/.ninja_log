@@ -1,0 +1,8 @@
+# ninja log v7
+3	598	7765444558625731	CMakeFiles/HighMath.dir/main.cpp.obj	a6475d14b2c37ba
+2496	3209	7765443812695979	HighMath.exe	e2e25b256b7e3cc4
+5	1823	7765443787788230	_deps/fmt-build/CMakeFiles/fmt.dir/src/os.cc.obj	76be3973894c973d
+3	2317	7765443787768165	_deps/fmt-build/CMakeFiles/fmt.dir/src/format.cc.obj	78fc9c17eb572569
+2317	2495	7765443810917206	_deps/fmt-build/libfmt.a	80074102ac94490e
+4	595	7765444763974185	CMakeFiles/HighMath.dir/main.cpp.obj	8c017ba53a4599eb
+596	1306	7765444769884752	HighMath.exe	e2e25b256b7e3cc4

@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Projects/C++/HighMath/out/cmake_install.cmake",
+		"D:/Projects/C++/HighMath/out/_deps/fmt-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
